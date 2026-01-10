@@ -29,10 +29,6 @@ XFUND Generator converts DOCX document templates into annotated OCR datasets com
 - [[Datasets]] - Dataset sources, downloads, and papers
 - [[API-Reference]] - Python API documentation
 
-### Development
-- [[Testing]] - Running and writing tests
-- [[Contributing]] - How to contribute
-
 ## Requirements
 
 - **Python**: 3.9+
